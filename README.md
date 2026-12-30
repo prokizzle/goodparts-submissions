@@ -15,6 +15,22 @@ This repo is where you suggest additions. **An issue is a submission.**
 
 Listings credit the author and link to the source. You can submit your own work, or someone else's with their OK.
 
+## Or let your agent do it
+
+Two skills ship with this repo:
+
+```bash
+# Check a skill against the listing rules and open a pre-filled submission form
+npx skills add prokizzle/goodparts-submissions --skill submit-to-good-parts
+
+# Review your own repo against the twelve statements and get skill suggestions
+npx skills add prokizzle/goodparts-submissions --skill good-parts-review
+```
+
+Then ask your agent to "submit my skill to Good Parts" or "run a Good Parts review". The submit skill never posts for you: it opens the form, and you press Submit.
+
+The full catalog is at [goodparts.ai/catalog.json](https://goodparts.ai/catalog.json).
+
 ## What gets listed
 
 - **Skills:** an open-source license, a commit in the last six months, and nothing installed or run that the SKILL.md doesn't show. Skills that aren't on [skills.sh](https://skills.sh) yet are welcome; installs through `npx skills` put them on the leaderboard.
@@ -33,3 +49,7 @@ Each issue gets a status label:
 Removal requests are handled first and always granted.
 
 No GitHub account? The [Get featured](https://goodparts.ai/featured) page has an email address.
+
+## License
+
+The skills in `skills/` are MIT licensed. Submissions stay their authors'.
