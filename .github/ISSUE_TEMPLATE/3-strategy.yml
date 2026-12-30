@@ -1,0 +1,46 @@
+name: Share a strategy
+description: Share how your team works with agents, written up somewhere public.
+title: "[Strategy] "
+labels: ["submission: strategy", "status: new"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link to the write-up
+      description: A blog post, talk, repo README or thread.
+    validations:
+      required: true
+  - type: dropdown
+    id: statement
+    attributes:
+      label: Which statement does it help make true?
+      description: See all twelve at https://goodparts.ai
+      options:
+        - "01 Shared vision: Every agent knows what we're building and why."
+        - "02 Context: Each task starts with only the context it needs."
+        - "03 Verification: We find an agent's mistakes before our users do."
+        - "04 Consistency: Same task, same result."
+        - "05 Honesty: Agents say when they don't know."
+        - "06 Accountability: Every change has a human owner."
+        - "07 Approval: Risky actions wait for a person; routine ones don't."
+        - "08 Handoffs: Work passes between agents without loss."
+        - "09 Restraint: We add agents only when one isn't enough."
+        - "10 Memory: What one agent learns, the team keeps."
+        - "11 Traceability: We can see what any agent did, and why."
+        - "12 Economics: We know what our agents cost and what they return."
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: The idea, in two or three sentences
+      description: What your team does, and what changed because of it.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How you'd like to be credited
+      placeholder: Name, and a link to your site or GitHub
+    validations:
+      required: true

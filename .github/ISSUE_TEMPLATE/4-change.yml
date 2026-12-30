@@ -1,0 +1,30 @@
+name: Change or remove a listing
+description: Something about you or your work is listed and you want it described differently, moved or removed.
+title: "[Change] "
+labels: ["listing change", "status: new"]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Which listing?
+      description: The page link and the skill, app or strategy name.
+      placeholder: https://goodparts.ai/primer/approval, safety-guard
+    validations:
+      required: true
+  - type: dropdown
+    id: change
+    attributes:
+      label: What should change?
+      options:
+        - Remove it
+        - Describe it differently
+        - Move it to another statement or sub-category
+        - Fix a fact (license, stars, install command)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+    validations:
+      required: false
