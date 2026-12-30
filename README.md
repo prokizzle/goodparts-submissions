@@ -8,10 +8,10 @@ This repo is where you suggest additions. **An issue is a submission.**
 
 [Open an issue](https://github.com/prokizzle/goodparts-submissions/issues/new/choose) and pick a form:
 
-- **Submit a skill** — an agent skill that installs with `npx skills add <owner>/<repo> --skill <name>`
-- **Submit an app or tool** — an app, MCP server or tool built for teams working with agents
-- **Share a strategy** — how your team works with agents, written up somewhere public
-- **Change or remove a listing** — something of yours is listed and you want it changed or taken down
+- **Submit a skill:** an agent skill that installs with `npx skills add <owner>/<repo> --skill <name>`
+- **Submit an app or tool:** an app, MCP server or tool built for teams working with agents
+- **Share a strategy:** how your team works with agents, written up somewhere public
+- **Change or remove a listing:** something of yours is listed and you want it changed or taken down
 
 Listings credit the author and link to the source. You can submit your own work, or someone else's with their OK.
 
@@ -25,10 +25,10 @@ Listings credit the author and link to the source. You can submit your own work,
 
 Each issue gets a status label:
 
-- `status: new` — not reviewed yet
-- `status: needs info` — a question for you in the comments
-- `status: accepted` — it will be on the site in the next update, and the issue closes with a link
-- `status: declined` — closed with the reason
+- `status: new`: not reviewed yet
+- `status: needs info`: a question for you in the comments
+- `status: accepted`: it will be on the site in the next update, and the issue closes with a link
+- `status: declined`: closed with the reason
 
 Removal requests are handled first and always granted.
 
